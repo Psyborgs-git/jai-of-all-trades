@@ -1,0 +1,74 @@
+JAI OF ALL TRADES: CREDITS
+
+Sports car
+"Car Concept" by Eric Chadwick, Darmstadt Graphics Group GmbH, 2024.
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Changes: logos removed, plate changed, geometry simplified, wheels separated.
+
+People and cow
+Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft. MIT License.
+https://github.com/microsoft/Microsoft-Rocketbox
+Changes: textures resized, clips trimmed. Some bodies and heads are recombined, recoloured and dressed in code.
+
+Recorded sounds
+Cow, ducks, horse, cameras, popcorn, coins, kick, applause and the rest: BigSoundBank.com, by Joseph Sardin. CC0.
+https://bigsoundbank.com
+Changes: cut short and levelled.
+
+Real voices
+A few seconds of the speaker's own recorded voice opens some specials. Those words are theirs; the fighters and everything else they say are made up. From Wikimedia Commons.
+Changes: cut short and levelled.
+The White House. Public domain.
+https://commons.wikimedia.org/wiki/File:President_Obama_Speaks_at_the_White_House_Correspondents%E2%80%99_Association_Dinner.webm
+The White House. Public domain.
+https://commons.wikimedia.org/wiki/File:HUGE_ANNOUNCEMENT-_President_Trump_Doubles_Steel_Tariffs_to_50%25_to_Protect_American_Industry.webm
+Prime Minister's Office. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Liz_Truss's_first_speech_as_prime_minister.ogg
+Prime Minister of Canada. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Justin_Trudeau_voice.ogg
+Ministère de l'Europe et des Affaires étrangères. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_voice_sample.oga
+Echo of Moscow. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Angela_Merkel_voice.ogg
+Palazzo Chigi. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_-_Giorno_della_Libert%C3%A0.ogg
+Department of Foreign Affairs and Trade, Australia. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Prime_Minister_the_Hon_Tony_Abbott_MP's_video_message_to_Latin_America_Down_Under_2014.ogg
+Liline on Flickr. CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Elon_Musk%2C_SpaceX_%40_RAeS_(1).webm
+World Economic Forum. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Human_connection_is_still_important_to_people_Sam_Altman.webm
+
+The House of Parody
+Cartoon satire of public figures. Not made, approved or endorsed by any of them. The lines are made up.
+
+Fight moves
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+BVH conversion by Bruce Hahne. Changes: cut into single moves and fitted to other bodies.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Buildings, street furniture, cannon, surfaces and sky
+Poly Haven, CC0: https://polyhaven.com

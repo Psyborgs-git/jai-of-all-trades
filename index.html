@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#15181c" />
+  <title>Jai of All Trades</title>
+  <meta name="description" content="An open world on a very small planet, where you can take over anything." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jai of All Trades" />
+  <meta property="og:description" content="An open world on a very small planet, where you can take over anything. New challenge every day." />
+  <link rel="canonical" href="https://jaesmetaverse.com/" /><meta property="og:url" content="https://jaesmetaverse.com/" /><meta property="og:image" content="https://jaesmetaverse.com/share.jpg" /><meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%2315181c'/><path d='M5 18h22' stroke='%23f2b32c' stroke-width='3' stroke-dasharray='5 3'/></svg>" />
+  <script type="module" crossorigin src="/assets/index-rj_9mCsH.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BiJKoZCp.css">
+  <link rel="preload" href="/assets/physics-C6GCbKVJ.wasm" as="fetch" type="application/wasm" crossorigin />
+</head>
+<body>
+  <canvas id="view" role="img" aria-label="A city street on a very small planet"></canvas>
+  <main id="title">
+    <h1>Jai of All Trades</h1>
+    <p id="pitch">One small planet, six odd neighbourhoods. Take over anything on it.</p>
+    <div class="row"><button id="play" type="button" disabled>Loading</button><button id="explore" class="plain" type="button" hidden>Just explore</button><button class="plain" type="button" data-work>See the work</button><button class="plain" type="button" data-vr hidden>Enter VR</button></div>
+    <a id="credits" href="./credits.txt" target="_blank" rel="noopener">Credits</a>
+  </main>
+  <div id="hud" hidden>
+    <div id="who"><span id="body-name" aria-live="polite"></span><span id="place"></span><span id="speed" hidden></span></div>
+    <div id="top"><button id="today" type="button">Today</button><button type="button" data-work>Work</button><button id="mute" type="button" aria-pressed="false">Sound on</button><button id="rewind" type="button" disabled>Replay<kbd>R</kbd></button><button type="button" data-vr hidden>Enter VR</button></div>
+    <div id="run" hidden><b></b><span></span></div>
+    <div id="xp" role="status"><b></b><span></span><i></i></div>
+    <button id="radar" type="button" aria-label="Open the map"><canvas aria-hidden="true"></canvas><span>Map<kbd>M</kbd></span></button>
+    <div id="pins" aria-hidden="true"></div>
+    <div id="toast" role="status"></div>
+    <div id="charge" hidden><i></i><b></b><span>Orbit</span></div>
+    <div id="stick" aria-hidden="true"><i></i></div>
+    <div id="actions">
+      <button id="view-door" type="button" hidden><kbd>F</kbd><span></span></button>
+      <button id="act" type="button" hidden><kbd>E</kbd><span></span></button>
+      <button id="toss" type="button"><kbd>C</kbd><span>Cracker</span></button>
+      <button id="power" type="button"><kbd>Space</kbd><span></span></button>
+    </div>
+    <div id="choices" hidden></div>
+    <div id="keys"><kbd>W A S D</kbd> Move <kbd>Drag</kbd> Look</div>
+  </div>
+  <div id="bout" hidden>
+    <div class="side"><b></b><div role="meter" aria-label="Your health" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i><i></i></div><u></u></div>
+    <div class="side foe"><b></b><div role="meter" aria-label="Their health" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i><i></i></div><u></u></div>
+    <div id="versus" aria-hidden="true"><b></b><i></i><q></q></div>
+    <div id="shout" aria-hidden="true"></div><div id="said" role="status"></div>
+    <p id="tips"><kbd>W A S D</kbd> Move. Hold a direction and tap block to dodge</p>
+    <button id="quit" type="button">Walk away</button><button id="reset" type="button" hidden><kbd>R</kbd><span></span></button>
+    <div id="fists">
+      <button id="special" type="button" data-hit="special"><kbd>Space</kbd>Special</button>
+      <button type="button" data-hit="kick"><kbd>K</kbd>Kick</button>
+      <button type="button" data-hit="block"><kbd>L</kbd>Block</button>
+      <button type="button" data-hit="punch"><kbd>J</kbd>Punch</button>
+    </div>
+  </div>
+  <div id="dark" aria-hidden="true"></div>
+  <div id="voyage" hidden><b></b><span role="status"></span><button id="skip" type="button">Skip</button></div>
+  <dialog id="lost" role="alertdialog" aria-labelledby="lost-title"><h2 id="lost-title">The graphics stopped</h2><p>They usually come back by themselves in a moment.</p><button type="button">Reload the page</button></dialog>
+  <dialog id="work" aria-labelledby="work-title">
+    <header><h2 id="work-title">Work</h2><form method="dialog"><button>Close</button></form></header>
+    <p id="contact">Made by Jai. <a href="https://github.com/psyborgs-git" target="_blank" rel="me noopener">GitHub</a> <a href="mailto:sjainam74@gmail.com">sjainam74@gmail.com</a></p>
+    <section style="--d:#d9573f"><h3>Play Street</h3><ul><li><div><strong>OFF</strong> <span>Social hangouts</span><p>Turn a moment with people nearby into something to do. Find who is around, send an invite, vote on what to play and share games. Phones connect to each other over Bluetooth and Wi-Fi.</p><p class="stores"><a href="https://apps.apple.com/app/id6825215480" target="_blank" rel="noopener" aria-label="OFF on the App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=si.offsocial" target="_blank" rel="noopener" aria-label="OFF on Google Play">Google Play</a></p></div><button type="button" data-go="off" aria-label="Take me to OFF">Take me there</button></li></ul></section><section style="--d:#3f7fd9"><h3>Studio Row</h3><ul><li><div><strong>Cloudrobe</strong> <span>Digital closet</span><p>Open it and see what to wear today. Photograph the clothes you own and they land on a rail in your closet. Build outfits, log what you wear, and see what each wear costs.</p><p class="stores"><a href="https://apps.apple.com/app/id6847281813" target="_blank" rel="noopener" aria-label="Cloudrobe on the App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=be.cloudro.app" target="_blank" rel="noopener" aria-label="Cloudrobe on Google Play">Google Play</a></p></div><button type="button" data-go="cloudrobe" aria-label="Take me to Cloudrobe">Take me there</button></li></ul></section><section style="--d:#3fa37a"><h3>The Exchange</h3><ul><li><div><strong>Unbox</strong> <span>Dating, adults only</span><p>Dating for adults who don’t fit a profile form. Talk instead of swiping. Kit, an AI concierge, helps you say who you are and, if you say yes, helps the right people find you.</p><p class="stores"><a href="https://apps.apple.com/app/id6846820028" target="_blank" rel="noopener" aria-label="Unbox on the App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=unboxing.beyondigital.in" target="_blank" rel="noopener" aria-label="Unbox on Google Play">Google Play</a></p></div><button type="button" data-go="unbox" aria-label="Take me to Unbox">Take me there</button></li></ul></section><section style="--d:#b98a3a"><h3>The Neighbourhood</h3><ul><li><div><strong>BabyLens</strong> <span>Family app</span><p>A shared home for your baby’s care and your family’s memories. Log a feed, a nap or a diaper in a couple of taps, and everyone you invite sees the same day. Photos go only to the family you pick.</p><p class="stores"><a href="https://apps.apple.com/app/id6768995722" target="_blank" rel="noopener" aria-label="BabyLens on the App Store">App Store</a> <a href="https://play.google.com/store/apps/details?id=app.babylens" target="_blank" rel="noopener" aria-label="BabyLens on Google Play">Google Play</a></p></div><button type="button" data-go="babylens" aria-label="Take me to BabyLens">Take me there</button></li></ul></section>
+  </dialog>
+  <dialog id="map" aria-labelledby="map-title"><header><h2 id="map-title">The planet</h2><form method="dialog"><button>Close</button></form></header><div class="sheet"><canvas></canvas><div class="pins"></div></div><ul></ul></dialog>
+  <dialog id="card" aria-labelledby="card-title"><div></div><form method="dialog"><button>Back to the street</button></form></dialog>
+  <dialog id="daily" aria-labelledby="daily-title"><div></div></dialog>
+  <dialog id="replay" aria-label="Replay">
+    <canvas></canvas>
+    <div id="deck">
+      <fieldset><legend>Shape</legend><label><input type="radio" name="shape" value="tall" />Tall</label><label><input type="radio" name="shape" value="wide" />Wide</label></fieldset>
+      <button id="send" class="main" type="button" disabled></button>
+      <button id="copy" type="button">Copy link</button>
+      <form method="dialog"><button>Back to the street</button></form>
+      <output></output>
+    </div>
+  </dialog>
+  <script>
+    // Runs even when nothing else does: a script that never arrived, or a browser too old to read it.
+    addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT') document.getElementById('pitch').textContent = 'The game did not load. Check your connection and reload the page.'; }, true);
+  </script>
+  <noscript>
+    <style>html,body{height:auto;overflow:auto}#view,#play,#title [data-work],#work form{display:none}#title{padding-top:64px;position:static}dialog#work{max-height:none;margin:0 auto 48px;display:block;position:static}</style>
+  </noscript>
+</body>
+</html>
